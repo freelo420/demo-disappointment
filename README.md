@@ -1,6 +1,12 @@
 # demo disappointment
 
-Public copy of a CS2 Cache demo viewer experiment. The browser picture is a reconstruction. It does not match CS2 graphics 1:1. Local demos, Steam IDs, recordings, and extracted game files are not included. Copy `clip.example.json` to `clip.json` and point it at your own demo and Steam ID. Set `CS2_CONTENT` to your local `game/csgo` folder.
+## Goal
+
+Watch a CS2 demo in the browser, on the machine's CPU and RAM, without launching the CS2 client. The picture should look 1:1 with CS2.
+
+That goal is not met yet. The current browser picture is a reconstruction.
+
+Public copy of a CS2 Cache demo viewer experiment. Local demos, Steam IDs, recordings, and extracted game files are not included. Copy `clip.example.json` to `clip.json` and point it at your own demo and Steam ID. Set `CS2_CONTENT` to your local `game/csgo` folder.
 
 ## donk POV using CS Stats & Demos
 
