@@ -1,0 +1,20 @@
+# Writes the facts of the Rust parser to a file and compares two such files.
+# On its own, so that the Rust workspace stays as it is.
+[package]
+name = "facts-compare"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+anyhow = "1"
+omarcs = { path = "../crates/omarcs" }
+serde_json = "1"
+
+[profile.dev]
+overflow-checks = false
+
+[profile.release]
+debug = false

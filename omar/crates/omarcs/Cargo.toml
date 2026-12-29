@@ -1,0 +1,46 @@
+[package]
+name = "omarcs"
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+
+[lib]
+# The website also runs the analysis in the browser, see src/browser.rs.
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "omarcs"
+path = "src/main.rs"
+
+[features]
+# Lets OMARCS_FAKE_STEAM point at tests/fake_steam.py. Never part of a release.
+fake-steam = []
+
+[dependencies]
+ahash = "0.8"
+anyhow = "1"
+base64 = "0.23"
+bzip2 = "0.6"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde", "std"] }
+csgoproto = { path = "../../vendor/demoparser/src/csgoproto" }
+flate2 = "1"
+gltf = { version = "1", default-features = false, features = ["utils", "names"] }
+memmap2 = "0.9"
+parser = { path = "../../vendor/demoparser/src/parser" }
+regex = "1"
+ruzstd = "0.9"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[target.'cfg(not(target_family = "wasm"))'.dependencies]
+clap = { version = "4", features = ["derive"] }
+fs2 = "0.4"
+qrcode = { version = "0.15", default-features = false }
+rusqlite = { version = "0.40", features = ["bundled"] }
+toml = "1"
+ureq = "3"
+zip = { version = "6", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+rayon = "1"

@@ -1,0 +1,10 @@
+{
+  "demo": "Downloads/YOUR_DEMO.dem",
+  "map": "de_cache",
+  "steamId": "STEAM_ID",
+  "round": 1,
+  "start": 0,
+  "end": 1,
+  "label": "player",
+  "reserve": 0
+}
